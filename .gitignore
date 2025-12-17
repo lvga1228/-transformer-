@@ -1,0 +1,15 @@
+# ===== Mac 系统垃圾 =====
+.DS_Store
+
+# ===== 本地实验数据 / 模型 =====
+policy/
+data/test_recordings/
+runs/
+
+# ===== 机器人 / 仿真本地内容（如有）=====
+SoftGrasp_mj/
+robot/
+
+# ===== PyTorch / Lightning =====
+*.ckpt
+*.pickle

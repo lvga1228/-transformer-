@@ -1,0 +1,18 @@
+# ----- Basic packages -----
+click==8.1.7
+ConfigArgParse==1.7
+einops==0.8.0
+h5py==3.7.0
+numpy
+pandas
+tqdm
+Pillow
+matplotlib==3.7.5   # 最后一个支持 Python 3.8 的版本
+
+# ----- PyTorch (MPS 支持) -----
+torch
+torchvision
+torchaudio
+
+# ----- Optional tools -----
+ipython==8.12.3
